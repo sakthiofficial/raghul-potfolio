@@ -1,0 +1,33 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="rrr-seal-title rrr-seal-desc">
+  <title id="rrr-seal-title">Ragul Ruban Raj — Identity Seal</title>
+  <desc id="rrr-seal-desc">Luxury R monogram seal with circular identity text. Light version for dark backgrounds.</desc>
+
+  <defs>
+    <path id="ring-text-path" d="M600 122 A478 478 0 1 1 599.99 122 Z"/>
+  </defs>
+
+  <!-- Outer decorative rings -->
+  <circle cx="600" cy="600" r="524" stroke="#F2EEE8" stroke-opacity="0.2" stroke-width="1.5"/>
+  <circle cx="600" cy="600" r="478" stroke="#F2EEE8" stroke-opacity="0.1" stroke-width="1"/>
+
+  <!-- Circular identity text -->
+  <text fill="#F2EEE8" font-size="45" font-family="'Cormorant Garamond', 'Times New Roman', Georgia, serif" letter-spacing="9" opacity="0.85">
+    <textPath href="#ring-text-path" startOffset="50%" text-anchor="middle">
+      RAGUL RUBAN RAJ  •  CREATIVE VISUAL STORYTELLER
+    </textPath>
+  </text>
+
+  <!-- R Letterform — scaled and centered in the seal -->
+  <g transform="translate(286, 266) scale(1.1)">
+    <path
+      fill-rule="evenodd"
+      fill="#F2EEE8"
+      d="M135 104 L156 104 C210 102 276 116 316 157 C350 192 349 238 326 274 C304 308 268 318 156 318 L156 415 L135 415 Z M158 125 C208 123 258 136 290 170 C316 198 317 233 298 261 C281 280 255 287 158 286 Z"
+    />
+    <rect x="97" y="102" width="98" height="2" fill="#F2EEE8"/>
+    <rect x="97" y="415" width="98" height="2" fill="#F2EEE8"/>
+    <path d="M250 318 C292 326 344 350 387 386 C417 411 434 434 442 452" stroke="#F2EEE8" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M156 358 C204 350 260 367 304 392 C346 416 376 440 394 464" stroke="#F2EEE8" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M156 398 A50 50 0 0 1 96 344" stroke="#F2EEE8" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+</svg>
