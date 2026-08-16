@@ -6,7 +6,7 @@ import { createPortal } from "react-dom";
 import { portfolio } from "@/data/portfolio";
 import Magnetic from "@/components/Magnetic";
 
-const SHOWREEL_URL = "https://www.youtube.com/embed/OoXmpmNz87A?autoplay=1&rel=0";
+const SHOWREEL_URL = "https://www.youtube.com/embed/VisLLeIjA7M?autoplay=1&rel=0";
 
 export default function Hero() {
   const { name, title, specialization, heroHeadline, heroDescription } = portfolio;
@@ -194,8 +194,9 @@ export default function Hero() {
             </Magnetic>
             <Magnetic strength={12}>
               <motion.a
-                href="#contact"
+                href="/Raahul Resume - 2026.pdf"
                 className="btn-secondary"
+                download
                 whileHover={{ y: -3, scale: 1.015 }}
                 whileTap={{ scale: 0.99 }}
                 transition={{ type: "spring", stiffness: 280, damping: 22 }}
@@ -235,13 +236,13 @@ export default function Hero() {
 
             {/* Main content */}
             <div className="hero-reel-content">
-              <p className="hero-reel-label">Showreel</p>
+              <p className="hero-reel-label">INTRODUCTION FILM </p>
               <div className="hero-reel-play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M8 5v14l11-7z" />
                 </svg>
               </div>
-              <p className="hero-reel-year">2 0 2 5</p>
+              {/* <p className="hero-reel-year">2 0 2 5</p> */}
             </div>
 
             {/* Progress bar footer */}
@@ -273,8 +274,8 @@ export default function Hero() {
           <div className="video-modal" role="dialog" aria-modal="true" aria-labelledby="showreel-modal-title">
             <div className="video-modal-header">
               <div>
-                <p className="video-modal-eyebrow">Showreel</p>
-                <h3 id="showreel-modal-title">2025 Showreel</h3>
+                <p className="video-modal-eyebrow">INTRODUCTION FILM </p>
+                <h3 id="showreel-modal-title">Showreel</h3>
               </div>
               <button
                 className="video-modal-close"

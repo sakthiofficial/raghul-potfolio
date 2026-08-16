@@ -1,12 +1,26 @@
+"use client";
+
 import { portfolio } from "@/data/portfolio";
 import ScrollReveal from "@/components/ScrollReveal";
+
+const isIPhoneUser = () => {
+  if (typeof window === "undefined") return false;
+  return /iPhone|iPad|iPod/.test(navigator.userAgent);
+};
+
+const getEmailHref = (email: string) => {
+  if (isIPhoneUser()) {
+    return `googlegmail://co?to=${email}`;
+  }
+  return `mailto:${email}`;
+};
 
 const contactCards = [
   {
     icon: "✉",
     label: "Email",
     getValue: (p: typeof portfolio) => p.email,
-    getHref: (p: typeof portfolio) => `mailto:${p.email}`,
+    getHref: (p: typeof portfolio) => getEmailHref(p.email),
   },
   {
     icon: "☎",
