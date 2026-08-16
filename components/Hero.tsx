@@ -251,7 +251,7 @@ export default function Hero() {
               <div className="hero-reel-progress">
                 <div className="hero-reel-progress-fill" />
               </div>
-              <span className="hero-reel-duration">3:24</span>
+              <span className="hero-reel-duration">00:25</span>
             </div>
           </div>
         </motion.div>
